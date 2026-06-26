@@ -1,4 +1,5 @@
 # testovoe_zadanie
+В проекте не написал сам ни строчки кода, пользовался codex, использую файлы agents.md и т.д.
 
 Flutter-приложение с демонстрационным onboarding/paywall flow.
 
